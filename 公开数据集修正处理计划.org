@@ -1,0 +1,27 @@
+在MobiAct_Dataset_v2.0中,包含
+
+Activities of Daily Living:
+
+| No.| Label | Activity                   | Trials | Duration | Description                                       |
+| 1  | STD   | Standing                   | 1      | 5min     | Standing with subtle movements                    |
+| 2  | WAL   | Walking                    | 1      | 5min     | Normal walking                                    |
+| 3  | JOG   | Jogging                    | 3      | 30s      | Jogging                                           |
+| 4  | JUM   | Jumping                    | 3      | 30s      | Continuous jumping                                |
+| 5  | STU   | Stairs up                  | 6      | 10s      | Stairs up (10 stairs)                             |
+| 6  | STN   | Stairs down                | 6      | 10s      | Stairs down (10 stairs)                           |
+| 7  | SCH   | Stand to sit(sit on chair) | 6      | 6s       | Transition from standing to sitting               |
+| 8  | SIT   | Sitting on chair           | 1      | 1min     | Sitting on a chair with subtle movements          |
+| 9  | CHU   | Sit to stand(chair up)     | 6      | 6s       | Transition from sitting to standing               |
+| 10 | CSI   | Car-step in                | 6      | 6s       | Step in a car                                     |
+| 11 | CSO   | Car-step out               | 6      | 6s       | Step out a car                              |
+| 12 | LYI   | Lying                      | 12     | -        | Activity taken from the lying period after a fall |
+
+
+Falls:
+| No.| Label | Activity           | Trials | Duration | Description                                             |
+| 10 | FOL   | Forward-lying      | 3      | 10s      | Fall Forward from standing, use of hands to dampen fall |
+| 11 | FKL   | Front-knees-lying  | 3      | 10s      | Fall forward from standing, first impact on knees       |
+| 12 | BSC   | Back-sitting-chair | 3      | 10s      | Fall backward while trying to sit on a chair            |
+| 13 | SDL   | Sideward-lying     | 3      | 10s      | Fall sidewards from standing, bending legs              |
+
+暂时不做CSO，CSI的数据
